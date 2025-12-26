@@ -1,0 +1,19 @@
+{
+  "name": "paradise-nursery",
+  "version": "1.0.0",
+  "description": "This is a shopping cart application for an online plant shop called e-PlantShopping.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-redux": "^9.2.0",
+    "react-scripts": "^5.0.1"
+  }
+}
